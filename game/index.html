@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — a day of fishing</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1626; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+          background: radial-gradient(120% 100% at 50% 0%, #173a5e 0%, #0b1626 70%); }
+  #game { display: block; touch-action: none; cursor: crosshair;
+          box-shadow: 0 24px 80px rgba(0,0,0,.55); border-radius: 6px; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden;
+            clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Lantern Tide fishing game: hold and release to cast, press again when a fish bites, then hold to reel while keeping line tension in the green"></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
